@@ -1,0 +1,8 @@
+torch
+mlflow[databricks]>=3
+optuna
+kagglehub
+pandas
+matplotlib
+fastapi
+uvicorn
